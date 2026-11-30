@@ -1,0 +1,13 @@
+{
+  "package": "Citron",
+  "version": "v3.7.5",
+  "buildId": "f8cfa6c4",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
