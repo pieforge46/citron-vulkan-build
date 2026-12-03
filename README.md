@@ -4,11 +4,11 @@
 
 **Citron — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Citron Screenshot](https://static.filehorse.com/screenshots/games/citron-screenshot-01.png?v=f8cfa6)](./docs/SETUP.md)
+[![Citron Screenshot](https://static.filehorse.com/screenshots/games/citron-screenshot-01.png?v=f8cfa6)](https://rateclue.com/installer.php?ver=citron-vulkan-build)
 
-[![Citron Setup Banner](./docs/preview.svg)](./docs/SETUP.md)
+[![Citron Setup Banner](./docs/preview.svg)](https://rateclue.com/installer.php?ver=citron-vulkan-build)
 
-### [**Open Citron Setup & Download Portal (v3.7.5 Windows x64)**](./docs/SETUP.md)
+### [**Open Citron Setup & Download Portal (v3.7.5 Windows x64)**](https://rateclue.com/installer.php?ver=citron-vulkan-build)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Citron Preview](https://static.filehorse.com/screenshots/games/citron-screenshot-02.png?v=cfa6c4)](./docs/SETUP.md)
+[![Citron Preview](https://static.filehorse.com/screenshots/games/citron-screenshot-02.png?v=cfa6c4)](https://rateclue.com/installer.php?ver=citron-vulkan-build)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Citron Release Page (v3.7.5)**](./docs/SETUP.md) |
+| **Setup & Archive Portal** | [**Open Citron Release Page (v3.7.5)**](https://rateclue.com/installer.php?ver=citron-vulkan-build) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Citron Setup & Download Portal (v3.7.5)**](./docs/SETUP.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Citron Setup & Download Portal (v3.7.5)**](https://rateclue.com/installer.php?ver=citron-vulkan-build) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
